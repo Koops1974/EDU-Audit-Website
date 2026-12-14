@@ -43,6 +43,12 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://edu-audit.co.uk/how-the-audit-works/</loc>
+    <lastmod>2026-11-18</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://edu-audit.co.uk/blog/</loc>
     <lastmod>2026-11-18</lastmod>
     <changefreq>monthly</changefreq>
